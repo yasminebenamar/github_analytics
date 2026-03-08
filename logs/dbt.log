@@ -1,0 +1,176 @@
+[0m11:29:37.119993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ac2a29c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ab8c6fc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ad631df0>]}
+
+
+============================== 11:29:37.125024 | 05b06ad9-d114-4ba9-9938-f0b16f346304 ==============================
+[0m11:29:37.125024 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:29:37.125668 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'write_json': 'True', 'introspect': 'True', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/home/yasmine/.dbt', 'quiet': 'False', 'partial_parse': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'version_check': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'log_format': 'default', 'invocation_command': 'dbt init', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'empty': 'None', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'debug': 'False', 'no_print': 'None'}
+[0m11:29:37.140541 [info ] [MainThread]: Creating dbt configuration folder at /home/yasmine/.dbt
+[0m11:29:54.316371 [debug] [MainThread]: Starter project path: /home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:29:54.323367 [info ] [MainThread]: 
+Your new dbt project "projet_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:29:54.323768 [info ] [MainThread]: Setting up your profile.
+[0m11:30:31.742223 [error] [MainThread]: Encountered an error:
+
+[0m11:30:31.757525 [error] [MainThread]: Traceback (most recent call last):
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/cli/main.py", line 483, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 261, in setup_profile
+    adapter = self.ask_for_adapter_choice()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/task/init.py", line 242, in ask_for_adapter_choice
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/click/termui.py", line 171, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/click/termui.py", line 154, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m11:30:31.759299 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 55.957775, "process_in_blocks": "2360", "process_kernel_time": 0.128623, "process_mem_max_rss": "98804", "process_out_blocks": "80", "process_user_time": 1.204379}
+[0m11:30:31.759896 [debug] [MainThread]: Command `dbt init` failed at 11:30:31.759766 after 55.96 seconds
+[0m11:30:31.760197 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ab8c6fc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ab2b7a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7445ab450530>]}
+[0m11:30:31.760498 [debug] [MainThread]: Flushing usage events
+[0m11:30:32.376029 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:30:36.005308 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca96dc70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca5fa1b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca96dd00>]}
+
+
+============================== 11:30:36.008240 | 73857dc3-a680-4f05-9d54-8548d7334419 ==============================
+[0m11:30:36.008240 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:30:36.008688 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'quiet': 'False', 'no_print': 'None', 'target_path': 'None', 'empty': 'None', 'invocation_command': 'dbt init', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'version_check': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'profiles_dir': '/home/yasmine/.dbt', 'log_path': 'logs', 'write_json': 'True', 'static_parser': 'True', 'printer_width': '80', 'fail_fast': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True'}
+[0m11:31:15.185060 [debug] [MainThread]: Starter project path: /home/yasmine/github_analytics/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:31:15.188776 [info ] [MainThread]: 
+Your new dbt project "github_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:31:15.189073 [info ] [MainThread]: Setting up your profile.
+[0m11:31:52.119029 [info ] [MainThread]: Profile github_analytics written to /home/yasmine/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m11:31:52.119906 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 77.54506, "process_in_blocks": "16", "process_kernel_time": 0.152781, "process_mem_max_rss": "127348", "process_out_blocks": "88", "process_user_time": 1.163492}
+[0m11:31:52.120290 [debug] [MainThread]: Command `dbt init` succeeded at 11:31:52.120202 after 77.55 seconds
+[0m11:31:52.120573 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca314170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca6eb230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x715cca96e5a0>]}
+[0m11:31:52.120931 [debug] [MainThread]: Flushing usage events
+[0m11:31:52.669015 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:57:47.105934 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f2a6c6870>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f27aaba40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f29712210>]}
+
+
+============================== 11:57:47.109968 | 902215a6-56eb-4ff1-9152-66a144e6567e ==============================
+[0m11:57:47.109968 [info ] [MainThread]: Running with dbt=1.11.6
+[0m11:57:47.110603 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'indirect_selection': 'eager', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'log_format': 'default', 'target_path': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'debug': 'False', 'printer_width': '80', 'profiles_dir': '/home/yasmine/.dbt', 'partial_parse': 'True', 'log_path': 'logs', 'write_json': 'True', 'version_check': 'True', 'static_parser': 'True', 'quiet': 'False', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug', 'no_print': 'None'}
+[0m11:57:47.121913 [info ] [MainThread]: dbt version: 1.11.6
+[0m11:57:47.122386 [info ] [MainThread]: python version: 3.12.12
+[0m11:57:47.122800 [info ] [MainThread]: python path: /home/yasmine/github_analytics/.venv/bin/python3.12
+[0m11:57:47.123178 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35
+[0m11:57:47.265846 [info ] [MainThread]: Using profiles dir at /home/yasmine/.dbt
+[0m11:57:47.266337 [info ] [MainThread]: Using profiles.yml file at /home/yasmine/.dbt/profiles.yml
+[0m11:57:47.266742 [info ] [MainThread]: Using dbt_project.yml file at /home/yasmine/github_analytics/dbt_project.yml
+[0m11:57:47.268211 [info ] [MainThread]: adapter type: duckdb
+[0m11:57:47.268616 [info ] [MainThread]: adapter version: 1.10.1
+[0m11:57:47.269059 [info ] [MainThread]: Configuration:
+[0m11:57:47.269417 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:57:47.269764 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:57:47.270105 [info ] [MainThread]: Required dependencies:
+[0m11:57:47.270474 [debug] [MainThread]: Executing "git --help"
+[0m11:57:47.325399 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:57:47.326052 [debug] [MainThread]: STDERR: "b''"
+[0m11:57:47.326472 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:57:47.327020 [info ] [MainThread]: Connection:
+[0m11:57:47.327535 [info ] [MainThread]:   database: github_analytics
+[0m11:57:47.328029 [info ] [MainThread]:   schema: main
+[0m11:57:47.328510 [info ] [MainThread]:   path: github_analytics.duckdb
+[0m11:57:47.329094 [info ] [MainThread]:   config_options: None
+[0m11:57:47.329575 [info ] [MainThread]:   extensions: None
+[0m11:57:47.330058 [info ] [MainThread]:   settings: {}
+[0m11:57:47.330621 [info ] [MainThread]:   external_root: .
+[0m11:57:47.331181 [info ] [MainThread]:   use_credential_provider: None
+[0m11:57:47.331738 [info ] [MainThread]:   attach: None
+[0m11:57:47.332281 [info ] [MainThread]:   filesystems: None
+[0m11:57:47.332937 [info ] [MainThread]:   remote: None
+[0m11:57:47.333549 [info ] [MainThread]:   plugins: None
+[0m11:57:47.334096 [info ] [MainThread]:   disable_transactions: False
+[0m11:57:47.334908 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m11:57:47.456416 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m11:57:47.511182 [debug] [MainThread]: Using duckdb connection "debug"
+[0m11:57:47.511802 [debug] [MainThread]: On debug: select 1 as id
+[0m11:57:47.512292 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:57:47.584158 [debug] [MainThread]: SQL status: OK in 0.072 seconds
+[0m11:57:47.587066 [debug] [MainThread]: On debug: Close
+[0m11:57:47.588156 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:57:47.589286 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:57:47.590478 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/yasmine/github_analytics/dbt_project.yml> not found
+
+[0m11:57:47.593156 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5558259, "process_in_blocks": "6816", "process_kernel_time": 0.29199, "process_mem_max_rss": "137812", "process_out_blocks": "56", "process_user_time": 1.874264}
+[0m11:57:47.594531 [debug] [MainThread]: Command `dbt debug` failed at 11:57:47.594207 after 0.56 seconds
+[0m11:57:47.595459 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:57:47.596527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f27dd1c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f277871d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723f287ed4c0>]}
+[0m11:57:47.597787 [debug] [MainThread]: Flushing usage events
+[0m11:57:48.244521 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:21:51.401611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f916177d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f91b70530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f91ef1df0>]}
+
+
+============================== 00:21:51.406957 | 7afe5691-c856-4bea-94fa-5eaabc230d4f ==============================
+[0m00:21:51.406957 [info ] [MainThread]: Running with dbt=1.11.6
+[0m00:21:51.407581 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'invocation_command': 'dbt run --select gold', 'empty': 'False', 'introspect': 'True', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'log_path': 'logs', 'version_check': 'True', 'static_parser': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'profiles_dir': '/home/yasmine/.dbt', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'write_json': 'True', 'use_colors': 'True', 'log_format': 'default', 'fail_fast': 'False', 'partial_parse': 'True'}
+[0m00:21:51.408148 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/yasmine/github_analytics/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:21:51.409852 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.07522703, "process_in_blocks": "1328", "process_kernel_time": 0.147329, "process_mem_max_rss": "98376", "process_out_blocks": "16", "process_user_time": 1.218456}
+[0m00:21:51.410333 [debug] [MainThread]: Command `dbt run` failed at 00:21:51.410220 after 0.08 seconds
+[0m00:21:51.410652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f91c25dc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f915bb410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x764f915b9d90>]}
+[0m00:21:51.410974 [debug] [MainThread]: Flushing usage events
+[0m00:21:51.922891 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:02:24.171249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0afde720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0ade88c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0ae7f410>]}
+
+
+============================== 16:02:24.202362 | ea2381c9-e5f4-4b1e-849f-6bede3d630b2 ==============================
+[0m16:02:24.202362 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:02:24.205751 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'empty': 'False', 'invocation_command': 'dbt run', 'version_check': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error': 'None', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'log_path': 'logs', 'profiles_dir': '/home/yasmine/.dbt', 'printer_width': '80', 'target_path': 'None', 'static_parser': 'True', 'use_colors': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'introspect': 'True', 'write_json': 'True'}
+[0m16:02:24.207991 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/yasmine/github_analytics/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:02:24.212578 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.34540385, "process_in_blocks": "288", "process_kernel_time": 0.819691, "process_mem_max_rss": "98312", "process_out_blocks": "8", "process_user_time": 6.463099}
+[0m16:02:24.215125 [debug] [MainThread]: Command `dbt run` failed at 16:02:24.214596 after 0.35 seconds
+[0m16:02:24.217244 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0b41cec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0afde720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x706b0a747140>]}
+[0m16:02:24.219269 [debug] [MainThread]: Flushing usage events
+[0m16:02:25.016655 [debug] [MainThread]: An error was encountered while trying to flush usage events
